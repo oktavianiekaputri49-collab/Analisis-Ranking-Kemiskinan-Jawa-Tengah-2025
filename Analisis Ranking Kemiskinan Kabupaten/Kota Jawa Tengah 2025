@@ -1,0 +1,91 @@
+📊 Analisis Ranking Kemiskinan Jawa Tengah 2025
+Deskripsi Project:
+Project ini membahas analisis ranking tingkat kemiskinan kabupaten/kota di Jawa Tengah tahun 2025 menggunakan data dari Badan Pusat Statistik (BPS).
+
+Analisis dilakukan untuk mengetahui:
+Persentase kemiskinan setiap kabupaten/kota
+Ranking daerah berdasarkan tingkat kemiskinan
+Rata-rata tingkat kemiskinan di Jawa Tengah
+Daerah dengan tingkat kemiskinan tertinggi
+Daerah dengan tingkat kemiskinan terendah
+Perbedaan tingkat kemiskinan antar wilayah
+
+Tujuan Project:
+Menganalisis tingkat kemiskinan di Jawa Tengah tahun 2025
+Membandingkan tingkat kemiskinan antar kabupaten/kota
+Mengidentifikasi daerah dengan kemiskinan tertinggi dan terendah
+Menyajikan hasil analisis dalam bentuk tabel dan grafik
+Melatih kemampuan analisis data menggunakan Microsoft Excel
+
+Tools yang Digunakan:
+Microsoft Excel
+Statistik Deskriptif
+Data Visualization
+
+Dataset
+Sumber Data:
+Badan Pusat Statistik (BPS) Jawa Tengah 2025
+
+Data yang digunakan meliputi:
+Kabupaten/Kota
+Persentase Kemiskinan
+Ranking Daerah
+Rata-rata Kemiskinan
+Nilai Tertinggi
+Nilai Terendah
+
+Metode Analisis
+Metode yang digunakan:
+Statistik deskriptif
+Ranking data (sorting)
+Perhitungan rata-rata
+Analisis nilai maksimum dan minimum
+Penyajian grafik data
+Interpretasi hasil analisis
+
+Tahapan Pengolahan Data:
+Mengumpulkan data kemiskinan dari BPS
+Menginput data ke Microsoft Excel
+Mengurutkan data berdasarkan persentase kemiskinan
+Menentukan ranking setiap daerah
+Menghitung nilai rata-rata kemiskinan
+Membuat grafik 5 daerah dengan tingkat kemiskinan tertinggi
+Membuat grafik 5 daerah dengan tingkat kemiskinan terendah
+Menafsirkan hasil analisis
+
+Hasil Analisis
+Hasil analisis menunjukkan bahwa:
+5 Kabupaten/Kota dengan Tingkat Kemiskinan Tertinggi
+Ranking	Kabupaten/Kota	Persentase (%)
+1	Brebes	14,15
+2	Kebumen	13,58
+3	Wonosobo	13,34
+4	Pemalang	13,32
+5	Banjarnegara	13,28
+5 Kabupaten/Kota dengan Tingkat Kemiskinan Terendah
+Ranking	Kabupaten/Kota	Persentase (%)
+31	Kota Pekalongan	6,14
+32	Jepara	5,79
+33	Kota Magelang	5,68
+34	Kota Salatiga	4,20
+35	Kota Semarang	3,80
+Temuan Utama
+Kabupaten Brebes memiliki tingkat kemiskinan tertinggi di Jawa Tengah tahun 2025.
+Kota Semarang memiliki tingkat kemiskinan terendah.
+Rata-rata tingkat kemiskinan Jawa Tengah berada pada angka 9,19%.
+Daerah dengan tingkat kemiskinan tinggi didominasi oleh wilayah kabupaten.
+Kota-kota besar cenderung memiliki tingkat kemiskinan yang lebih rendah dibandingkan sebagian besar kabupaten.
+
+Skill yang Dipelajari:
+Data Analysis
+Statistik Deskriptif
+Data Cleaning
+Pengolahan Data Excel
+Data Visualization
+Ranking Analysis
+Interpretasi Data Sosial Ekonomi
+
+Author:
+Oktaviani Eka Putri
+
+#Data Analysis #Statistics #Microsoft Excel #BPS Kemiskinan Jawa Tengah #Data Visualization #Portfolio #Project
